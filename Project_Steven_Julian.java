@@ -33,7 +33,7 @@ public class Project_Steven_Julian {
         Policy policy = new Policy(policyNumber, providerName, firstName, lastName,
                                    age, smokingStatus, height, weight);
 
-        // Display results exactly as in sample
+        
         System.out.println("\nPolicy Number: " + policy.getPolicyNumber());
         System.out.println("Provider Name: " + policy.getProviderName());
         System.out.println("Policyholder’s First Name: " + policy.getFirstName());
