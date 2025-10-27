@@ -18,7 +18,7 @@ public class Project_Steven_Julian {
 
         System.out.print("Please enter the Policyholder’s Age: ");
         int age = input.nextInt();
-        input.nextLine(); // clear newline
+        input.nextLine(); // clear newlie
 
         System.out.print("Please enter the Policyholder’s Smoking Status (smoker/non-smoker): ");
         String smokingStatus = input.nextLine();

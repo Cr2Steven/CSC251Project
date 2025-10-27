@@ -1,6 +1,13 @@
 // Policy.java
 import java.util.Scanner;
 
+<<<<<<< Updated upstream
+=======
+/**
+ * The Policy class represents an insuranc policy
+ */
+ 
+>>>>>>> Stashed changes
 public class Policy {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
